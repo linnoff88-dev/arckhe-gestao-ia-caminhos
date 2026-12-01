@@ -1,21 +1,10 @@
-# GestêÂ£o de IA: 8 competêÂªncias, cursos e projetos, e como usar na sua empresa
+[![arckhe-gestao-ia-caminhos — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-gestao-ia-caminhos/)
 
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+# Gestão de IA: 8 competências, cursos e projetos, e como usar na sua empresa
 
+Vídeo explicativo com avatar e voz do Nei (Explicavideos v2): o que muda na gestão quando a empresa passa a ter agentes, a tese (gerenciar agentes é gestão de pessoas com mais medida), processo não é sagrado e o LOOP-R, a constituição por agente, as 8 competências do gestor de IA, os cursos e os projetos abertos da área Gestão de IA do eventos ARCKHÉ AI, e como usar no seu trabalho, na sua equipe e na sua empresa.
 
-VêÂ­deo explicativo com avatar e voz do Nei (Explicavideos v2): o que muda na gestêÂ£o quando a empresa passa a ter agentes, a tese (gerenciar agentes êÂ© gestêÂ£o de pessoas com mais medida), processo nêÂ£o êÂ© sagrado e o LOOP-R, a constituiêÂ§êÂ£o por agente, as 8 competêÂªncias do gestor de IA, os cursos e os projetos abertos da êÂ¡rea GestêÂ£o de IA do eventos ARCKHê, e como usar no seu trabalho, na sua equipe e na sua empresa.
+- Assistir: https://linnoff88-dev.github.io/arckhe-gestao-ia-caminhos/videos/
+- Área: https://linnoff88-dev.github.io/arckhe-gestao-ia-caminhos/gestao-ia/
 
-- Assistir: https://linnoff88-dev.github.io/
-- êÂrea: https://eventos.ARCKHê.pro/gestao-ia/
-
-ConteêÂºdo aberto e gratuito do [ARCKHê AI](https://ARCKHê AI).
-
----
-
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+Conteúdo aberto e gratuito do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-gestao-ia-caminhos).
