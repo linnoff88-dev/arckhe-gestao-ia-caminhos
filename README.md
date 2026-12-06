@@ -7,4 +7,4 @@ Vídeo explicativo com avatar e voz do Nei (Explicavideos v2): o que muda na ges
 - Assistir: https://linnoff88-dev.github.io/arckhe-gestao-ia-caminhos/videos/
 - Área: https://linnoff88-dev.github.io/arckhe-gestao-ia-caminhos/gestao-ia/
 
-Conteúdo aberto e gratuito do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-gestao-ia-caminhos).
+Conteúdo aberto e gratuito do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-gestao-ia-caminhos/).
